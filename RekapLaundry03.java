@@ -114,3 +114,4 @@ public class RekapLaundry03 {
         sc.close();
     }
 }
+ 
